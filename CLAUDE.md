@@ -46,6 +46,7 @@ Ferramenta web (um único `index.html`, Three.js r160 + Fabric 5.3) para persona
 - Exportar: Imagens PNG (arte 300 dpi + mockup juntos), SVG, Modelo 3D GLB, Vídeo, Folha PDF, Ficha JSON, ZIP.
 - Fontes da interface: Montserrat (títulos) + Inter. Nada de Zalando Sans Expanded ou IBM Plex Mono (eram da DSA).
 - Textos da interface: curtos e objetivos, só o necessário.
+- Aba Logo > Padrão de teste: `testSvg()` gera grade de bolinhas (amarelas a cada 8, bolinha vermelha = canto superior esquerdo). "Quadrado" e "Cobrir área". Usar para validar todo modelo novo (frente, costas, lado).
 - Exportar (modal próprio), vídeo cinematográfico (tema claro/escuro, preview, trava a interface).
 - Camiseta/moletom: `remapWrap` refaz o UV para a estampa contornar a peça; cordões do moletom sem estampa.
 
