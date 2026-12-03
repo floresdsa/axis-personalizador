@@ -1,7 +1,7 @@
 # Axis Studio
 
 Produto público da **Axis** (startup do usuário), derivado do Personalizador 3D interno da DSA Engenharia.
-Ferramenta web (um único `index.html`, Three.js r160 + Fabric 5.3) para personalizar produtos em 3D (camiseta, moletom, boné, caneca, ecobag, mochila, porta-copos, .glb importado).
+Ferramenta web (um único `index.html`, Three.js r160 + Fabric 5.3) para personalizar produtos em 3D (camiseta, moletom, boné, .glb importado).
 
 ## Visão do produto
 - SaaS público para personalizar produtos em 3D, com um **catálogo de personalização repleto de opções** (vestuário, brindes, acessórios, embalagens etc.), indo bem além dos 7 modelos herdados.
@@ -39,8 +39,12 @@ Ferramenta web (um único `index.html`, Three.js r160 + Fabric 5.3) para persona
 - Funções de nuvem herdadas (`g`, `base`, `listVis`, `putFile`) ainda falam a língua do Graph e ficam inativas; trocar pela API da Axis.
 
 ## Funcionalidades herdadas (v44 DSA)
-- Menu lateral com seções recolhíveis: Vestuário, Brindes, Outros modelos (importar .glb), **Meus projetos** (Ver todos, Rascunhos, Salvos, Excluídos 24 h) e **Modelos web** (projetos publicados pela comunidade).
+- Menu lateral com seções recolhíveis: Vestuário, Outros modelos (importar .glb), **Meus projetos** (Ver todos, Rascunhos, Salvos, Excluídos 24 h) e **Modelos web** (projetos publicados pela comunidade).
 - Sem modelos prontos (Corporativo/Esportivo etc.), sem paletas fixas, sem logos e frases de exemplo: removidos de propósito.
+- Removidos de propósito (não recriar): Brindes, aba Estilos (paleta automática e fundos), resumo das áreas, abrir ficha técnica, botão Mockup do topo, dicas e textos explicativos informais.
+- Exportar: Imagens PNG (arte 300 dpi + mockup juntos), SVG, Modelo 3D GLB, Vídeo, Folha PDF, Ficha JSON, ZIP.
+- Fontes da interface: Montserrat (títulos) + Inter. Nada de Zalando Sans Expanded ou IBM Plex Mono (eram da DSA).
+- Textos da interface: curtos e objetivos, só o necessário.
 - Exportar (modal próprio), vídeo cinematográfico (tema claro/escuro, preview, trava a interface).
 - Camiseta/moletom: `remapWrap` refaz o UV para a estampa contornar a peça; cordões do moletom sem estampa.
 

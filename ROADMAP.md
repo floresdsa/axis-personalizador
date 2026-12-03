@@ -43,4 +43,5 @@
 - 2026-12-03: versão própria começa em **v1** (não continua a numeração da DSA).
 - 2026-12-03: v1 com marca Axis: logo vetorizado (4 versões), grafite #373435 + amarelo #F9CB35, paleta base genérica, sem modelos prontos, paletas fixas nem logos/frases de exemplo.
 - 2026-12-03: projetos organizados em **Meus projetos** e **Modelos web** (publicados pela comunidade); acabou o conceito de "Biblioteca"/equipe.
+- 2026-12-03: v2 enxuta: sem Brindes e aba Estilos, exportação com PNG unificado (arte + mockup) e GLB próprio, fontes Montserrat + Inter, painel direito mais limpo, lockup Axis Studio.
 - Nomes considerados e descartados: Axis Orbita, Prova3D, Axis Forma, Merchio.
