@@ -1,13 +1,13 @@
 {
-  "name": "Personalizador 3D DSA",
-  "short_name": "Personalizador",
-  "description": "Personalize produtos em 3D com a identidade DSA.",
+  "name": "Axis Studio",
+  "short_name": "Axis Studio",
+  "description": "Personalize produtos em 3D.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#171D33",
-  "theme_color": "#171D33",
-  "lang": "pt-BR",
+  "background_color": "#373435",
+  "theme_color": "#373435",
+  "lang": "pt-PT",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
     {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}

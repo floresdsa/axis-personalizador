@@ -30,18 +30,19 @@ Ferramenta web (um único `index.html`, Three.js r160 + Fabric 5.3) para persona
 - Nome da ferramenta: **Axis Studio** (decidido em 2026-12-03).
 
 ## Arquivos
-- `index.html`: o app inteiro. Versão no `<span class="ver">vNN</span>`; subir 1 a cada entrega. Começou da v44 da DSA.
+- `index.html`: o app inteiro. Versão própria no `<span class="ver">vNN</span>`, começando em **v1** (não segue a numeração da DSA); subir 1 a cada entrega.
 - `models/*.js`: modelos 3D embutidos.
-- `manifest.webmanifest`, `icon-*.png`: PWA (ainda com ícone/nome antigos, trocar).
+- `manifest.webmanifest`, `icon-*.png`: PWA com nome e ícone Axis Studio.
+- `LOGOS` no index.html: logo Axis vetorizado (principal, horizontal, símbolo, letras), usado só na interface (menu, login, ícone, vídeo). Cores: `#373435` e `#F9CB35`.
 - `ROADMAP.md`: plano do produto e decisões tomadas. Atualizar sempre que algo for decidido.
-- **Sem `config.json`**: o login Microsoft/SharePoint era da DSA. Sem ele o app salva só no navegador (localStorage). O login próprio será definido na etapa de hospedagem.
+- **Login**: tela própria (e-mail/senha, criar conta, Google, Apple, Microsoft). Ainda sem servidor: objeto `AUTH` no index.html com `ready:false`, botões avisam que chega no beta e o app salva só no navegador. Ligar o provedor na etapa de hospedagem preenchendo `AUTH` e chamando `setUser()`.
+- Funções de nuvem herdadas (`g`, `base`, `listVis`, `putFile`) ainda falam a língua do Graph e ficam inativas; trocar pela API da Axis.
 
 ## Funcionalidades herdadas (v44 DSA)
-- Menu lateral com seções recolhíveis: Vestuário, Brindes, Outros modelos (importar .glb), Projetos.
-- Projetos: Biblioteca, Rascunhos (autosave), Salvos, Públicos, Excluídos 24 h (IndexedDB).
+- Menu lateral com seções recolhíveis: Vestuário, Brindes, Outros modelos (importar .glb), **Meus projetos** (Ver todos, Rascunhos, Salvos, Excluídos 24 h) e **Modelos web** (projetos publicados pela comunidade).
+- Sem modelos prontos (Corporativo/Esportivo etc.), sem paletas fixas, sem logos e frases de exemplo: removidos de propósito.
 - Exportar (modal próprio), vídeo cinematográfico (tema claro/escuro, preview, trava a interface).
 - Camiseta/moletom: `remapWrap` refaz o UV para a estampa contornar a peça; cordões do moletom sem estampa.
-- Código de login MSAL/Graph ainda existe no index.html, mas fica inativo sem config.json. Remover/substituir quando houver o login novo.
 
 ## Publicar
 - Por enquanto: commit + push na branch `main` deste repo. Hospedagem definitiva na Europa (Portugal) a definir.
