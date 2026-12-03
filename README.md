@@ -1,5 +1,5 @@
-# Personalizador 3D - Axis
+# Axis Studio
 
-Ferramenta web para personalizar produtos em 3D. Produto da Axis.
+Ferramenta web para personalizar produtos em 3D, com catálogo amplo de opções. Produto da Axis.
 
 Plano e decisões: [ROADMAP.md](ROADMAP.md).
