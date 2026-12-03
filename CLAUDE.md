@@ -27,6 +27,7 @@ Ferramenta web (um único `index.html`, Three.js r160 + Fabric 5.3) para persona
 ## Marca Axis
 - Logos em `marca/`: `axis-positivo.png` (fundo claro) e `axis-negativo.png` (fundo escuro). Originais no OneDrive do usuário em `_Axis Soluções`.
 - Cores do logo: cinza grafite `#373435` e amarelo `#F9CB35`.
+- **Guia oficial: `marca/IDENTIDADE.md`** (cores, fontes, logo, tom de voz). Seguir sempre. Ignorar qualquer identidade roxa/pêssego/Poppins: não é do Axis Studio.
 - Nome da ferramenta: **Axis Studio** (decidido em 2026-12-03).
 
 ## Arquivos
